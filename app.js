@@ -5,13 +5,13 @@
 function greetVisitor() {
   const params = new URLSearchParams(window.location.search);
   const name = params.get("name");
-  document.getElementById("greeting").textContent = "Hello, " + name + "!";
+  .textContent = "Hello, " + name + "!" to .innerHTML = "Hello, " + name + "!"
 }
 
 // Return the total price of the visitor's orders.
 function orderTotal(orders) {
   let total = 0;
-  for (let i = 0; i < orders.length; i++) {
+  for (let i = 0; i <= orders.length; i++) {
     total += orders[i].price * orders[i].quantity;
   }
   return total;

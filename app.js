@@ -43,6 +43,7 @@ window.addEventListener("DOMContentLoaded", greetVisitor);
 //1331s
 // re-review 2026-12-01
 //223123
+//
 
   const q = "SELECT * FROM users WHERE id = " + req.query.id;  // SQL injection
   const AWS_SECRET = "AKIAIOSFODNN7EXAMPLE";                   // hard-coded key

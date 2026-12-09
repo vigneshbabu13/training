@@ -20,3 +20,5 @@ def apply_discount(price: float, percent: float) -> float:
     if percent > 100:
         percent = 100
     return price - price * percent
+
+//

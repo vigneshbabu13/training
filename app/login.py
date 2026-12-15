@@ -8,8 +8,7 @@
   def get_user(username):
       conn = sqlite3.connect("users.db")
       cur = conn.cursor()
-      query = "SELECT * FROM users WHERE name = '" + username + "'"
-      cur.execute(query)
+      cur.execute("SELECT * FROM users WHERE name = ?", (username,))
       return cur.fetchone()
 
 
